@@ -25,7 +25,7 @@ EOT
         contains(["Partial Upfront", "All Upfront", "No Upfront"], v.offering_type)
       )
     ])
-    error_message = "must be one of: Partial Upfront, All Upfront, No Upfront"
+    error_message = "must be one of: \"Partial Upfront\", \"All Upfront\", \"No Upfront\""
   }
 }
 
